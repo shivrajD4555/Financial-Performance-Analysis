@@ -1,0 +1,16 @@
+Branch_ID,Branch_Name,City,State,Region,Manager_Name
+B001,Mumbai Central Branch,Mumbai,Maharashtra,West,Rajesh Sharma
+B002,Pune Main Branch,Pune,Maharashtra,West,Neha Kulkarni
+B003,Nagpur Branch,Nagpur,Maharashtra,West,Amit Patil
+B004,Ahmedabad Branch,Ahmedabad,Gujarat,West,Karan Mehta
+B005,Surat Branch,Surat,Gujarat,West,Priya Shah
+B006,Jaipur Branch,Jaipur,Rajasthan,North,Ankit Verma
+B007,Delhi Connaught Place,Delhi,Delhi,North,Rahul Gupta
+B008,Noida Branch,Noida,Uttar Pradesh,North,Sneha Yadav
+B009,Lucknow Branch,Lucknow,Uttar Pradesh,North,Deepak Mishra
+B010,Chandigarh Branch,Chandigarh,Chandigarh,North,Komal Singh
+B011,Bengaluru Main Branch,Bengaluru,Karnataka,South,Rakesh Rao
+B012,Chennai Branch,Chennai,Tamil Nadu,South,Kavya Iyer
+B013,Hyderabad Branch,Hyderabad,Telangana,South,Vikram Reddy
+B014,Kochi Branch,Kochi,Kerala,South,Ananya Nair
+B015,Kolkata Branch,Kolkata,West Bengal,East,Sourav Banerjee

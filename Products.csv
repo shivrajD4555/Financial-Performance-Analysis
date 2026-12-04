@@ -1,0 +1,31 @@
+Product_ID,Product_Name,Category,Sub_Category,Cost_Price,Selling_Price
+P1001,Personal Loan Basic,Loan,Personal Loan,1200,1800
+P1002,Personal Loan Premium,Loan,Personal Loan,1800,2600
+P1003,Home Loan Standard,Loan,Home Loan,3500,5000
+P1004,Home Loan Premium,Loan,Home Loan,4500,6200
+P1005,Car Loan Basic,Loan,Vehicle Loan,2000,2900
+P1006,Car Loan Premium,Loan,Vehicle Loan,2800,3900
+P1007,Education Loan,Loan,Education Loan,1500,2400
+P1008,Business Loan,Loan,Business Loan,5000,7200
+P1009,Gold Loan,Loan,Gold Loan,900,1500
+P1010,Agriculture Loan,Loan,Agriculture Loan,1800,2700
+P1011,Savings Account Basic,Banking,Savings Account,150,400
+P1012,Current Account,Banking,Current Account,300,700
+P1013,Salary Account,Banking,Salary Account,200,550
+P1014,Fixed Deposit 1 Year,Investment,Fixed Deposit,400,900
+P1015,Fixed Deposit 3 Year,Investment,Fixed Deposit,600,1200
+P1016,Recurring Deposit,Investment,Recurring Deposit,250,650
+P1017,Mutual Fund SIP Basic,Investment,Mutual Fund,800,1600
+P1018,Mutual Fund SIP Premium,Investment,Mutual Fund,1400,2600
+P1019,Equity Investment Plan,Investment,Stocks,2200,3800
+P1020,Retirement Plan,Investment,Pension Plan,1800,3200
+P1021,Credit Card Silver,Credit Card,Silver,250,700
+P1022,Credit Card Gold,Credit Card,Gold,450,1100
+P1023,Credit Card Platinum,Credit Card,Platinum,750,1800
+P1024,Travel Credit Card,Credit Card,Travel,600,1500
+P1025,Shopping Credit Card,Credit Card,Shopping,500,1300
+P1026,Health Insurance Basic,Insurance,Health Insurance,1200,2500
+P1027,Health Insurance Family,Insurance,Health Insurance,2500,4200
+P1028,Life Insurance Standard,Insurance,Life Insurance,1800,3500
+P1029,Life Insurance Premium,Insurance,Life Insurance,3200,5500
+P1030,Vehicle Insurance,Insurance,Motor Insurance,1000,2100

@@ -1,0 +1,31 @@
+Customer_ID,Customer_Name,Gender,Age,City,State,Customer_Type,Join_Date
+1001,Aarav Sharma,Male,32,Mumbai,Maharashtra,Retail,1/15/2022
+1002,Diya Patel,Female,28,Ahmedabad,Gujarat,Retail,2/18/2022
+1003,Rohan Verma,Male,45,Delhi,Delhi,Corporate,9/10/2021
+1004,Priya Singh,Female,37,Lucknow,Uttar Pradesh,Retail,1/25/2023
+1005,Vikram Rao,Male,41,Bengaluru,Karnataka,Corporate,3/12/2022
+1006,Neha Kulkarni,Female,29,Pune,Maharashtra,Retail,4/16/2022
+1007,Karan Mehta,Male,35,Surat,Gujarat,Retail,12/21/2021
+1008,Ananya Nair,Female,31,Kochi,Kerala,Corporate,2/11/2023
+1009,Rajesh Kumar,Male,48,Patna,Bihar,Corporate,7/30/2021
+1010,Sneha Joshi,Female,26,Nagpur,Maharashtra,Retail,5/14/2023
+1011,Aditya Deshmukh,Male,34,Nashik,Maharashtra,Retail,8/19/2022
+1012,Pooja Yadav,Female,39,Jaipur,Rajasthan,Corporate,11/28/2021
+1013,Rahul Gupta,Male,30,Indore,Madhya Pradesh,Retail,10/9/2022
+1014,Kavya Reddy,Female,27,Hyderabad,Telangana,Retail,3/1/2023
+1015,Manish Choudhary,Male,42,Chandigarh,Chandigarh,Corporate,5/15/2021
+1016,Shreya Banerjee,Female,33,Kolkata,West Bengal,Retail,6/24/2022
+1017,Nikhil Jain,Male,36,Bhopal,Madhya Pradesh,Retail,9/13/2022
+1018,Isha Kapoor,Female,24,Delhi,Delhi,Retail,4/20/2023
+1019,Sandeep Mishra,Male,50,Kanpur,Uttar Pradesh,Corporate,8/7/2021
+1020,Ritu Sharma,Female,38,Noida,Uttar Pradesh,Corporate,7/18/2022
+1021,Harsh Vora,Male,29,Rajkot,Gujarat,Retail,1/10/2023
+1022,Meera Iyer,Female,35,Chennai,Tamil Nadu,Corporate,2/5/2022
+1023,Amit Tiwari,Male,43,Varanasi,Uttar Pradesh,Retail,10/12/2021
+1024,Nandini Shetty,Female,31,Mangaluru,Karnataka,Retail,5/8/2022
+1025,Rohit Sinha,Male,40,Ranchi,Jharkhand,Corporate,6/29/2021
+1026,Sonali Das,Female,27,Bhubaneswar,Odisha,Retail,6/15/2023
+1027,Deepak Arora,Male,46,Ludhiana,Punjab,Corporate,1/3/2022
+1028,Aishwarya Pillai,Female,30,Thiruvananthapuram,Kerala,Retail,11/17/2022
+1029,Sachin Pawar,Male,33,Aurangabad,Maharashtra,Retail,2/26/2023
+1030,Komal Shah,Female,28,Vadodara,Gujarat,Retail,4/12/2023
